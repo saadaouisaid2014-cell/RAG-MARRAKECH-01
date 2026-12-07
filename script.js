@@ -1,12 +1,12 @@
 const translations = {
   en: {
-    navHome: 'HOME', navCross: 'CROSS-PLAY', navClasses: 'CLASSES', navSafe: 'REFINEMENT +15', navFarm: 'OFFLINE FARM',
+    navHome: 'HOME', navCross: 'CROSS-PLAY', navClasses: 'CLASSES', navSafe: 'SAFE REFINE', navFarm: 'OFFLINE FARM',
     newDruid: 'NEW: DRUID', playOnSteam: 'PLAY ON STEAM', refine: 'REFINE',
     stepSteam: 'STEAM', stepInstall: 'INSTALL', stepGravity: 'GRAVITY', stepLogin: 'LOGIN',
     heroLaunchLine: 'Windows PC • Gravity account created in the game launcher | PC Specs: 12 GB RAM • 30 GB Available Disk Space',
     heroEyebrow: 'STEAM PC • CROSS-PLAY',
-    headline: 'REDISCOVER MIDGARD<br><span>ZERO LIMITS</span><span>REFINE WITH CONFIDENCE</span>',
-    heroCopy: 'Experience the open-world Ragnarok MMORPG in full HD.<br>Explore offline resource gains, 120 FPS support, and class reset options.',
+    headline: 'REDISCOVER MIDGARD<br><span>REFINE WITH CONFIDENCE</span>',
+    heroCopy: 'Explore the open-world Ragnarok MMORPG.<br>Discover offline resource gains, 120 FPS support, and class reset options.',
     ctaMicro: 'Free-to-Play <b>•</b> In-game purchases', pcRequirements: 'PC REQUIREMENTS', scrollExplore: 'SCROLL TO EXPLORE',
     crossLabel: 'PLAY YOUR WAY', crossKicker: 'ONE WORLD. EVERY SCREEN.', crossTitle: 'Your journey<br>goes <em>everywhere.</em>',
     crossCopy: 'See how your Gravity Account can keep your progress in sync between desktop and mobile, so you can continue your adventure on the go.',
@@ -17,7 +17,7 @@ const translations = {
     newClass: '✦ NEW CLASS', classCalling: 'THE CALL OF NATURE', classCombat: 'COMBAT STYLE', classRole: 'ROLE',
     signatureSkill: 'SIGNATURE SKILL', forgeLabel: 'REFINEMENT PROTECTION',
     forgeKicker: 'YOUR GEAR YOUR RULES', forgeTitle: 'Power up.<br><em>Refine with confidence.</em>',
-    forgeCopy: 'Refine gear up to +15.<br>No downgrade upon failure.',
+    forgeCopy: 'Refine gear safely.<br>No downgrade upon failure.',
     safeBadge: 'NO DOWNGRADE UPON FAILURE', safeBadgeSub: 'REFINEMENT PROTECTION', forgeLimit: 'REFINEMENT LIMIT',
     farmLabel: 'ADVENTURE NEVER STOPS', farmKicker: 'YOUR NEXT LEVEL IS ALREADY WAITING',
     farmTitle: 'Log off.<br><em>Level up.</em>', farmCopy: "Real life calls. Your adventure keeps going. See what your party brings home while you're away.",
@@ -31,13 +31,13 @@ const translations = {
     joinCommunity: 'JOIN THE COMMUNITY', community: 'COMMUNITY'
   },
   th: {
-    navHome: 'หน้าแรก', navCross: 'เล่นข้ามแพลตฟอร์ม', navClasses: 'อาชีพ', navSafe: 'ตีบวก +15', navFarm: 'ฟาร์มออฟไลน์',
+    navHome: 'หน้าแรก', navCross: 'เล่นข้ามแพลตฟอร์ม', navClasses: 'อาชีพ', navSafe: 'ตีบวกอย่างปลอดภัย', navFarm: 'ฟาร์มออฟไลน์',
     newDruid: 'ใหม่: ดรูอิด', playOnSteam: 'เล่นบน STEAM', refine: 'ตีบวก',
     stepSteam: 'STEAM', stepInstall: 'ติดตั้ง', stepGravity: 'GRAVITY', stepLogin: 'เข้าสู่ระบบ',
     heroLaunchLine: 'Windows PC • สร้างบัญชี Gravity ในตัวเปิดเกม | สเปก PC: RAM 12 GB • พื้นที่ว่าง 30 GB',
     heroEyebrow: 'STEAM PC • เล่นข้ามแพลตฟอร์ม',
-    headline: 'หวนคืนสู่มิดการ์ด<br><span>ไร้ขีดจำกัด</span><span>ตีบวกอย่างมั่นใจ</span>',
-    heroCopy: 'สัมผัสโลกเปิดของ Ragnarok MMORPG ในความคมชัดระดับ Full HD<br>รับทรัพยากรขณะออฟไลน์ พร้อมรองรับ 120 FPS และตัวเลือกรีเซ็ตอาชีพ',
+    headline: 'หวนคืนสู่มิดการ์ด<br><span>ตีบวกอย่างมั่นใจ</span>',
+    heroCopy: 'สัมผัสโลกเปิดของ Ragnarok MMORPG พร้อมรองรับ 120 FPS<br>รับทรัพยากรขณะออฟไลน์ พร้อมตัวเลือกรีเซ็ตอาชีพ',
     ctaMicro: 'เล่นฟรี <b>•</b> มีไอเทมซื้อภายในเกม', pcRequirements: 'ความต้องการ PC', scrollExplore: 'เลื่อนเพื่อสำรวจ',
     crossLabel: 'เล่นในแบบของคุณ', crossKicker: 'โลกเดียว เล่นได้ทุกหน้าจอ', crossTitle: 'การผจญภัยของคุณ<br>ไปได้ <em>ทุกที่</em>',
     crossCopy: 'ผจญภัยต่อได้ทุกที่ บัญชี Gravity จะซิงค์ความคืบหน้าระหว่างคอมพิวเตอร์และมือถือ',
@@ -48,7 +48,7 @@ const translations = {
     newClass: '✦ อาชีพใหม่', classCalling: 'เสียงเรียกจากธรรมชาติ', classCombat: 'รูปแบบการต่อสู้', classRole: 'บทบาท',
     signatureSkill: 'สกิลเด่น', forgeLabel: 'ระบบป้องกันการลดระดับ',
     forgeKicker: 'อุปกรณ์ของคุณ กฎของคุณ', forgeTitle: 'เพิ่มพลัง.<br><em>ตีบวกอย่างมั่นใจ</em>',
-    forgeCopy: 'ตีบวกอุปกรณ์ได้ถึง +15<br>หากล้มเหลว ระดับอุปกรณ์จะไม่ลดลง',
+    forgeCopy: 'ตีบวกอุปกรณ์อย่างปลอดภัย<br>หากล้มเหลว ระดับอุปกรณ์จะไม่ลดลง',
     safeBadge: 'ล้มเหลวแล้วระดับไม่ลด', safeBadgeSub: 'ระบบป้องกันการลดระดับ', forgeLimit: 'ระดับตีบวกสูงสุด',
     farmLabel: 'การผจญภัยไม่เคยหยุด', farmKicker: 'เลเวลถัดไปรอคุณอยู่แล้ว',
     farmTitle: 'ออกจากเกม.<br><em>เลเวลอัป</em>', farmCopy: 'ชีวิตจริงเรียกหา แต่การผจญภัยยังดำเนินต่อ ดูของรางวัลที่ปาร์ตี้หามาให้',
@@ -62,13 +62,13 @@ const translations = {
     joinCommunity: 'เข้าร่วมชุมชน', community: 'ชุมชน'
   },
   id: {
-    navHome: 'BERANDA', navCross: 'CROSS-PLAY', navClasses: 'KELAS', navSafe: 'REFINEMENT +15', navFarm: 'FARM OFFLINE',
+    navHome: 'BERANDA', navCross: 'CROSS-PLAY', navClasses: 'KELAS', navSafe: 'SAFE REFINE', navFarm: 'FARM OFFLINE',
     newDruid: 'BARU: DRUID', playOnSteam: 'MAIN DI STEAM', refine: 'TEMPA',
     stepSteam: 'STEAM', stepInstall: 'INSTAL', stepGravity: 'GRAVITY', stepLogin: 'MASUK',
     heroLaunchLine: 'Windows PC • Akun Gravity dibuat di peluncur game | Spesifikasi PC: RAM 12 GB • Ruang tersedia 30 GB',
     heroEyebrow: 'STEAM PC • CROSS-PLAY',
-    headline: 'TEMUKAN KEMBALI MIDGARD<br><span>TANPA BATAS</span><span>REFINE DENGAN YAKIN</span>',
-    heroCopy: 'Jelajahi dunia terbuka Ragnarok MMORPG dalam Full HD.<br>Dapatkan sumber daya saat offline, dukungan 120 FPS, dan opsi reset kelas.',
+    headline: 'TEMUKAN KEMBALI MIDGARD<br><span>REFINE DENGAN YAKIN</span>',
+    heroCopy: 'Jelajahi dunia terbuka Ragnarok MMORPG.<br>Dapatkan sumber daya saat offline, dukungan 120 FPS, dan opsi reset kelas.',
     ctaMicro: 'Gratis dimainkan <b>•</b> Pembelian dalam game', pcRequirements: 'SPESIFIKASI PC', scrollExplore: 'GULIR UNTUK MENJELAJAH',
     crossLabel: 'BERMAIN SESUKAMU', crossKicker: 'SATU DUNIA. SEMUA LAYAR.', crossTitle: 'Petualanganmu<br>ada <em>di mana saja.</em>',
     crossCopy: 'Lanjutkan petualangan di mana pun. Akun Gravity menyinkronkan progres antara desktop dan ponsel.',
@@ -79,7 +79,7 @@ const translations = {
     newClass: '✦ KELAS BARU', classCalling: 'PANGGILAN ALAM', classCombat: 'GAYA BERTARUNG', classRole: 'PERAN',
     signatureSkill: 'SKILL ANDALAN', forgeLabel: 'PERLINDUNGAN REFINING',
     forgeKicker: 'GEARMU. ATURANMU.', forgeTitle: 'Jadi kuat.<br><em>Refine dengan yakin.</em>',
-    forgeCopy: 'Refine gear hingga +15.<br>Kegagalan tidak menurunkan level gear.',
+    forgeCopy: 'Refine gear safely.<br>Kegagalan tidak menurunkan level gear.',
     safeBadge: 'TIDAK TURUN SAAT GAGAL', safeBadgeSub: 'PERLINDUNGAN REFINING', forgeLimit: 'BATAS REFINING',
     farmLabel: 'PETUALANGAN TAK BERHENTI', farmKicker: 'LEVEL BERIKUTNYA SUDAH MENUNGGU',
     farmTitle: 'Keluar game.<br><em>Naik level.</em>', farmCopy: 'Kehidupan nyata memanggil. Petualanganmu tetap berlanjut. Lihat hasil farming timmu.',
@@ -93,7 +93,7 @@ const translations = {
     joinCommunity: 'GABUNG KOMUNITAS', community: 'KOMUNITAS'
   },
   'zh-CN': {
-    navHome: '首页', navCross: '跨平台', navClasses: '职业', navSafe: '精炼 +15', navFarm: '离线挂机',
+    navHome: '首页', navCross: '跨平台', navClasses: '职业', navSafe: '安全精炼', navFarm: '离线挂机',
     newDruid: '新职业：德鲁伊', playOnSteam: '在 STEAM 上游玩', refine: '精炼',
     stepSteam: 'STEAM', stepInstall: '安装', stepGravity: 'GRAVITY', stepLogin: '登录',
     heroLaunchLine: 'Windows PC • 在游戏启动器中创建 Gravity 账号 | PC 配置：12 GB 内存 • 30 GB 可用空间',
@@ -105,12 +105,12 @@ const translations = {
     crossCopy: '随时随地继续冒险。Gravity 账号可在电脑和手机之间同步进度。',
     syncTitle: 'GRAVITY 账号云同步', syncCopy: '一个账号，进度随时同步。',
     specCardOne: '为大屏体验打造', specCardTwo: '推荐内存', specCardThree: '可用存储空间',
-    classesLabel: '找到你的道路', classesKicker: '无限可能的世界', classesTitle: '成为你的<em>传奇。</em>',
+    classesLabel: '找到你的道路', classesKicker: '无限可能', classesTitle: '成为你的<em>传奇。</em>',
     classesCopy: '八种独特职业。选择职业，了解你在这个世界中的定位。',
     newClass: '✦ 新职业', classCalling: '自然的召唤', classCombat: '战斗风格', classRole: '定位',
     signatureSkill: '招牌技能', forgeLabel: '精炼保护',
     forgeKicker: '你的装备，你做主。', forgeTitle: '强化装备。<br><em>安心精炼。</em>',
-    forgeCopy: '将装备精炼至 +15。<br>失败时装备等级不会下降。',
+    forgeCopy: '安全精炼装备。<br>失败时装备等级不会下降。',
     safeBadge: '失败时等级不下降', safeBadgeSub: '精炼保护', forgeLimit: '精炼上限',
     farmLabel: '冒险永不停止', farmKicker: '下一等级已在等待',
     farmTitle: '离开游戏。<br><em>继续升级。</em>', farmCopy: '现实生活需要你的时间，冒险却不会停止。看看队伍为你带回了什么。',
@@ -127,13 +127,13 @@ const translations = {
 
 Object.assign(translations, {
   vi: {
-    navHome: 'TRANG CHỦ', navCross: 'CHƠI CHÉO NỀN TẢNG', navClasses: 'NGHỀ NGHIỆP', navSafe: 'CƯỜNG HÓA +15', navFarm: 'SĂN QUÁI NGOẠI TUYẾN',
+    navHome: 'TRANG CHỦ', navCross: 'CHƠI CHÉO NỀN TẢNG', navClasses: 'NGHỀ NGHIỆP', navSafe: 'CƯỜNG HÓA AN TOÀN', navFarm: 'SĂN QUÁI NGOẠI TUYẾN',
     newDruid: 'MỚI: DRUID', playOnSteam: 'CHƠI TRÊN STEAM', refine: 'TINH LUYỆN',
     stepSteam: 'STEAM', stepInstall: 'CÀI ĐẶT', stepGravity: 'GRAVITY', stepLogin: 'ĐĂNG NHẬP',
     heroLaunchLine: 'Windows PC • Tạo tài khoản Gravity trong trình khởi chạy game | Cấu hình PC: RAM 12 GB • Còn trống 30 GB',
     heroEyebrow: 'STEAM PC • CHƠI CHÉO',
     headline: 'TRỞ LẠI MIDGARD<br><span>VƯỢT MỌI GIỚI HẠN</span><span>AN TÂM CƯỜNG HÓA</span>',
-    heroCopy: 'Khám phá thế giới mở Ragnarok MMORPG sắc nét Full HD.<br>Nhận tài nguyên khi ngoại tuyến, hỗ trợ 120 FPS và có tùy chọn đặt lại nghề.',
+    heroCopy: 'Khám phá thế giới mở Ragnarok MMORPG.<br>Nhận tài nguyên khi ngoại tuyến, hỗ trợ 120 FPS và có tùy chọn đặt lại nghề.',
     ctaMicro: 'Miễn phí chơi <b>•</b> Có giao dịch trong game', pcRequirements: 'CẤU HÌNH PC', scrollExplore: 'CUỘN ĐỂ KHÁM PHÁ',
     crossLabel: 'CHƠI THEO CÁCH CỦA BẠN', crossKicker: 'MỘT THẾ GIỚI. MỌI MÀN HÌNH.', crossTitle: 'Hành trình của bạn<br>đến <em>mọi nơi.</em>',
     crossCopy: 'Tiếp tục cuộc phiêu lưu ở bất cứ đâu. Tài khoản Gravity đồng bộ tiến trình giữa máy tính và điện thoại.',
@@ -144,7 +144,7 @@ Object.assign(translations, {
     newClass: '✦ NGHỀ MỚI', classCalling: 'TIẾNG GỌI THIÊN NHIÊN', classCombat: 'PHONG CÁCH CHIẾN ĐẤU', classRole: 'VAI TRÒ',
     signatureSkill: 'KỸ NĂNG ĐẶC TRƯNG', forgeLabel: 'BẢO VỆ CƯỜNG HÓA',
     forgeKicker: 'TRANG BỊ CỦA BẠN. LUẬT CỦA BẠN.', forgeTitle: 'Tăng sức mạnh.<br><em>An tâm cường hóa.</em>',
-    forgeCopy: 'Cường hóa trang bị lên +15.<br>Thất bại không làm giảm cấp trang bị.',
+    forgeCopy: 'Cường hóa trang bị an toàn.<br>Thất bại không làm giảm cấp trang bị.',
     safeBadge: 'THẤT BẠI KHÔNG GIẢM CẤP', safeBadgeSub: 'BẢO VỆ CƯỜNG HÓA', forgeLimit: 'GIỚI HẠN CƯỜNG HÓA',
     farmLabel: 'CUỘC PHIÊU LƯU KHÔNG DỪNG LẠI', farmKicker: 'CẤP ĐỘ TIẾP THEO ĐANG CHỜ BẠN',
     farmTitle: 'Thoát game.<br><em>Vẫn lên cấp.</em>', farmCopy: 'Bạn bận việc đời thường, hành trình vẫn tiếp tục. Xem chiến lợi phẩm đội của bạn mang về.',
@@ -158,13 +158,13 @@ Object.assign(translations, {
     joinCommunity: 'THAM GIA CỘNG ĐỒNG', community: 'CỘNG ĐỒNG'
   },
   ms: {
-    navHome: 'LAMAN UTAMA', navCross: 'MAIN SILANG PLATFORM', navClasses: 'KELAS', navSafe: 'PENINGKATAN +15', navFarm: 'FARM LUAR TALIAN',
+    navHome: 'LAMAN UTAMA', navCross: 'MAIN SILANG PLATFORM', navClasses: 'KELAS', navSafe: 'TEMPAAN SELAMAT', navFarm: 'FARM LUAR TALIAN',
     newDruid: 'BAHARU: DRUID', playOnSteam: 'MAIN DI STEAM', refine: 'TEMPA',
     stepSteam: 'STEAM', stepInstall: 'PASANG', stepGravity: 'GRAVITY', stepLogin: 'LOG MASUK',
     heroLaunchLine: 'Windows PC • Akaun Gravity dibuat dalam pelancar permainan | Spesifikasi PC: RAM 12 GB • Ruang tersedia 30 GB',
     heroEyebrow: 'STEAM PC • MAIN SILANG PLATFORM',
-    headline: 'TEMUI SEMULA MIDGARD<br><span>TANPA BATAS</span><span>TINGKATKAN DENGAN YAKIN</span>',
-    heroCopy: 'Alami dunia terbuka Ragnarok MMORPG dalam Full HD.<br>Peroleh sumber semasa luar talian, sokongan 120 FPS dan pilihan tetapan semula kelas.',
+    headline: 'TEMUI SEMULA MIDGARD<br><span>TINGKATKAN DENGAN YAKIN</span>',
+    heroCopy: 'Alami dunia terbuka Ragnarok MMORPG.<br>Peroleh sumber semasa luar talian, sokongan 120 FPS dan pilihan tetapan semula kelas.',
     ctaMicro: 'Percuma untuk dimainkan <b>•</b> Pembelian dalam permainan', pcRequirements: 'KEPERLUAN PC', scrollExplore: 'TATAL UNTUK TEROKA',
     crossLabel: 'PILIH CARA ANDA', crossKicker: 'SATU DUNIA. SETIAP SKRIN.', crossTitle: 'Pengembaraan anda<br>ke <em>mana-mana.</em>',
     crossCopy: 'Sambung pengembaraan di mana-mana. Akaun Gravity menyegerakkan kemajuan antara komputer dan telefon.',
@@ -175,7 +175,7 @@ Object.assign(translations, {
     newClass: '✦ KELAS BAHARU', classCalling: 'PANGGILAN ALAM', classCombat: 'GAYA PERTEMPURAN', classRole: 'PERANAN',
     signatureSkill: 'KEMAHIRAN IKONIK', forgeLabel: 'PERLINDUNGAN PENINGKATAN',
     forgeKicker: 'GEAR ANDA. PERATURAN ANDA.', forgeTitle: 'Tambah kuasa.<br><em>Tingkatkan dengan yakin.</em>',
-    forgeCopy: 'Tingkatkan gear hingga +15.<br>Kegagalan tidak menurunkan tahap gear.',
+    forgeCopy: 'Tingkatkan gear dengan selamat.<br>Kegagalan tidak menurunkan tahap gear.',
     safeBadge: 'TAHAP TIDAK TURUN JIKA GAGAL', safeBadgeSub: 'PERLINDUNGAN PENINGKATAN', forgeLimit: 'HAD PENINGKATAN',
     farmLabel: 'PENGEMBARAAN TIDAK BERHENTI', farmKicker: 'TAHAP SETERUSNYA SEDANG MENANTI',
     farmTitle: 'Log keluar.<br><em>Naik tahap.</em>', farmCopy: 'Urusan dunia nyata menanti, pengembaraan anda tetap diteruskan. Lihat hasil yang dibawa pulang oleh parti anda.',
@@ -189,13 +189,13 @@ Object.assign(translations, {
     joinCommunity: 'SERTAI KOMUNITI', community: 'KOMUNITI'
   },
   tl: {
-    navHome: 'HOME', navCross: 'CROSS-PLAY', navClasses: 'MGA KLASE', navSafe: 'REFINEMENT +15', navFarm: 'OFFLINE FARM',
+    navHome: 'HOME', navCross: 'CROSS-PLAY', navClasses: 'MGA KLASE', navSafe: 'SAFE REFINE', navFarm: 'OFFLINE FARM',
     newDruid: 'BAGO: DRUID', playOnSteam: 'LARUIN SA STEAM', refine: 'I-REFINE',
     stepSteam: 'STEAM', stepInstall: 'I-INSTALL', stepGravity: 'GRAVITY', stepLogin: 'MAG-LOG IN',
     heroLaunchLine: 'Windows PC • Gumawa ng Gravity account sa game launcher | PC Specs: 12 GB RAM • 30 GB na bakanteng storage',
     heroEyebrow: 'STEAM PC • CROSS-PLAY',
     headline: 'BALIKAN ANG MIDGARD<br><span>WALANG HANGGANAN</span><span>TULOY ANG LABAN</span>',
-    heroCopy: 'Damhin ang open-world na Ragnarok MMORPG sa Full HD.<br>Makakuha ng resources habang offline, may 120 FPS support, at opsyon sa class reset.',
+    heroCopy: 'Damhin ang open-world na Ragnarok MMORPG.<br>Makakuha ng resources habang offline, may 120 FPS support, at opsyon sa class reset.',
     ctaMicro: 'Libreng laruin <b>•</b> May in-game purchases', pcRequirements: 'PC REQUIREMENTS', scrollExplore: 'MAG-SCROLL PARA MAG-EXPLORE',
     crossLabel: 'IKAW ANG PUMILI', crossKicker: 'ISANG MUNDO. LAHAT NG SCREEN.', crossTitle: 'Dalhin ang adventure<br><em>kahit saan.</em>',
     crossCopy: 'Ituloy ang adventure kahit nasaan ka. Nagsi-sync ang Gravity Account ng progreso sa PC at mobile.',
@@ -206,7 +206,7 @@ Object.assign(translations, {
     newClass: '✦ BAGONG KLASE', classCalling: 'TAWAG NG KALIKASAN', classCombat: 'ESTILO NG LABAN', classRole: 'ROLE',
     signatureSkill: 'NATATANGING SKILL', forgeLabel: 'PROTEKSYON SA REFINEMENT',
     forgeKicker: 'GEAR MO. PANUNTUNAN MO.', forgeTitle: 'Palakasin.<br><em>Mag-refine nang may kumpiyansa.</em>',
-    forgeCopy: 'I-refine ang gear hanggang +15.<br>Hindi bababa ang level ng gear kapag pumalya.',
+    forgeCopy: 'I-refine ang gear nang ligtas.<br>Hindi bababa ang level ng gear kapag pumalya.',
     safeBadge: 'WALANG PAGBABA KAPAG PUMALYA', safeBadgeSub: 'PROTEKSYON SA REFINEMENT', forgeLimit: 'REFINEMENT LIMIT',
     farmLabel: 'HINDI HUMIHINTO ANG ADVENTURE', farmKicker: 'HINIHINTAY NA ANG SUSUNOD NA LEVEL',
     farmTitle: 'Mag-log out.<br><em>Mag-level up.</em>', farmCopy: 'May buhay sa labas ng laro, pero tuloy pa rin ang adventure mo. Tingnan ang naiuwi ng party mo.',
@@ -220,13 +220,13 @@ Object.assign(translations, {
     joinCommunity: 'SUMALI SA KOMUNIDAD', community: 'KOMUNIDAD'
   },
   'zh-TW': {
-    navHome: '首頁', navCross: '跨平台遊玩', navClasses: '職業', navSafe: '精煉 +15', navFarm: '離線掛機',
+    navHome: '首頁', navCross: '跨平台遊玩', navClasses: '職業', navSafe: '安全精煉', navFarm: '離線掛機',
     newDruid: '新職業：德魯伊', playOnSteam: '在 STEAM 上遊玩', refine: '精煉',
     stepSteam: 'STEAM', stepInstall: '安裝', stepGravity: 'GRAVITY', stepLogin: '登入',
     heroLaunchLine: 'Windows PC • 在遊戲啟動器中建立 Gravity 帳號 | PC 規格：12 GB 記憶體 • 30 GB 可用空間',
     heroEyebrow: 'STEAM PC • 跨平台遊玩',
     headline: '重返米德加爾特<br><span>突破極限</span><span>安心精煉</span>',
-    heroCopy: '以 Full HD 體驗 Ragnarok MMORPG 開放世界。<br>離線獲取資源、支援 120 FPS，並提供職業重置選項。',
+    heroCopy: '體驗 Ragnarok MMORPG 開放世界。<br>離線獲取資源、支援 120 FPS，並提供職業重置選項。',
     ctaMicro: '免費遊玩 <b>•</b> 含遊戲內購買', pcRequirements: 'PC 系統需求', scrollExplore: '向下探索',
     crossLabel: '隨心暢玩', crossKicker: '一個世界，所有螢幕。', crossTitle: '你的冒險<br><em>無處不在。</em>',
     crossCopy: '隨時隨地繼續冒險。Gravity 帳號會在電腦與手機間同步進度。',
@@ -237,7 +237,7 @@ Object.assign(translations, {
     newClass: '✦ 新職業', classCalling: '自然的召喚', classCombat: '戰鬥風格', classRole: '定位',
     signatureSkill: '招牌技能', forgeLabel: '精煉保護',
     forgeKicker: '你的裝備，你作主。', forgeTitle: '強化裝備。<br><em>安心精煉。</em>',
-    forgeCopy: '將裝備精煉至 +15。<br>失敗時裝備等級不會下降。',
+    forgeCopy: '安全精煉裝備。<br>失敗時裝備等級不會下降。',
     safeBadge: '失敗時等級不下降', safeBadgeSub: '精煉保護', forgeLimit: '精煉上限',
     farmLabel: '冒險永不停止', farmKicker: '下一個等級已在等待',
     farmTitle: '登出遊戲。<br><em>繼續升級。</em>', farmCopy: '現實生活需要你的時間，冒險卻不會停止。看看隊伍為你帶回了什麼。',
@@ -259,9 +259,9 @@ const extendedTranslations = {
     chooseClassWeapon: 'Choose a class weapon', chooseDevice: 'Choose your device',
     classSwordsman: 'Swordsman', classDruid: 'Druid', classGunslinger: 'Gunslinger', classMage: 'Mage',
     classArcher: 'Archer', classAcolyte: 'Acolyte', classThief: 'Thief', classMerchant: 'Merchant',
-    selectedWeapon: 'SELECTED WEAPON', forgeHeading: 'REFINE <em>+15</em>',
-    materialLine: 'Material: {material}', statsLine: 'Key Stats: {stats}', bonusLine: 'Bonus at +15: {bonus}',
-    forgeTierLine: '+{level} SELECTED — +15 BONUS: {bonus}',
+    selectedWeapon: 'SELECTED WEAPON', forgeHeading: 'REFINE',
+    materialLine: 'Material: {material}', statsLine: 'Key Stats: {stats}', bonusLine: 'Bonus: {bonus}',
+    forgeTierLine: '+{level} SELECTED',
     pronteraForge: 'PRONTERA FORGE', refinementSystem: 'REFINEMENT PREVIEW', online: 'PREVIEW',
     materialLabel: 'MATERIAL', selected: 'SELECTED', bonus: 'BONUS', breakChance: 'NO DOWNGRADE UPON FAILURE',
     alwaysSafe: 'REFINEMENT PREVIEW', refinementGuaranteed: 'NO DOWNGRADE UPON FAILURE', safe15: 'REFINEMENT PROTECTION',
@@ -294,9 +294,9 @@ const extendedTranslations = {
     chooseClassWeapon: 'เลือกอาวุธอาชีพ', chooseDevice: 'เลือกอุปกรณ์',
     classSwordsman: 'นักดาบ', classDruid: 'ดรูอิด', classGunslinger: 'มือปืน', classMage: 'นักเวท',
     classArcher: 'นักธนู', classAcolyte: 'อโคไลต์', classThief: 'โจร', classMerchant: 'พ่อค้า',
-    selectedWeapon: 'อาวุธที่เลือก', forgeHeading: 'ตีบวก <em>+15</em>',
-    materialLine: 'วัสดุ: {material}', statsLine: 'ค่าสถานะหลัก: {stats}', bonusLine: 'โบนัสที่ +15: {bonus}',
-    forgeTierLine: 'เลือก +{level} — โบนัส +15: {bonus}',
+    selectedWeapon: 'อาวุธที่เลือก', forgeHeading: 'ตีบวก',
+    materialLine: 'วัสดุ: {material}', statsLine: 'ค่าสถานะหลัก: {stats}', bonusLine: 'โบนัส: {bonus}',
+    forgeTierLine: 'เลือก +{level}',
     pronteraForge: 'โรงตีเหล็กพรอนเทรา', refinementSystem: 'ตัวอย่างการตีบวก', online: 'ตัวอย่าง',
     materialLabel: 'วัสดุ', selected: 'เลือกแล้ว', bonus: 'โบนัส', breakChance: 'ล้มเหลวแล้วระดับไม่ลด',
     alwaysSafe: 'ตัวอย่างการตีบวก', refinementGuaranteed: 'ระดับไม่ลดเมื่อการตีบวกล้มเหลว', safe15: 'ป้องกันการลดระดับ',
@@ -329,9 +329,9 @@ const extendedTranslations = {
     chooseClassWeapon: 'Pilih senjata kelas', chooseDevice: 'Pilih perangkat',
     classSwordsman: 'Pendekar Pedang', classDruid: 'Druid', classGunslinger: 'Penembak', classMage: 'Penyihir',
     classArcher: 'Pemanah', classAcolyte: 'Akolit', classThief: 'Pencuri', classMerchant: 'Pedagang',
-    selectedWeapon: 'SENJATA DIPILIH', forgeHeading: 'REFINE <em>+15</em>',
-    materialLine: 'Material: {material}', statsLine: 'Stat Utama: {stats}', bonusLine: 'Bonus di +15: {bonus}',
-    forgeTierLine: '+{level} DIPILIH — BONUS +15: {bonus}',
+    selectedWeapon: 'SENJATA DIPILIH', forgeHeading: 'REFINE',
+    materialLine: 'Material: {material}', statsLine: 'Stat Utama: {stats}', bonusLine: 'Bonus: {bonus}',
+    forgeTierLine: '+{level} DIPILIH',
     pronteraForge: 'BENGKEL PRONTERA', refinementSystem: 'PRATINJAU REFINING', online: 'PRATINJAU',
     materialLabel: 'MATERIAL', selected: 'DIPILIH', bonus: 'BONUS', breakChance: 'TIDAK TURUN SAAT GAGAL',
     alwaysSafe: 'PRATINJAU REFINING', refinementGuaranteed: 'KEGAGALAN TIDAK MENURUNKAN LEVEL', safe15: 'PERLINDUNGAN REFINING',
@@ -364,9 +364,9 @@ const extendedTranslations = {
     chooseClassWeapon: '选择职业武器', chooseDevice: '选择设备',
     classSwordsman: '剑士', classDruid: '德鲁伊', classGunslinger: '枪手', classMage: '法师',
     classArcher: '弓箭手', classAcolyte: '服事', classThief: '盗贼', classMerchant: '商人',
-    selectedWeapon: '已选武器', forgeHeading: '精炼 <em>+15</em>',
-    materialLine: '材料：{material}', statsLine: '主要属性：{stats}', bonusLine: '+15加成：{bonus}',
-    forgeTierLine: '已选 +{level} — +15加成：{bonus}',
+    selectedWeapon: '已选武器', forgeHeading: '精炼',
+    materialLine: '材料：{material}', statsLine: '主要属性：{stats}', bonusLine: '加成：{bonus}',
+    forgeTierLine: '已选 +{level}',
     pronteraForge: '普隆德拉锻造炉', refinementSystem: '精炼预览', online: '预览',
     materialLabel: '材料', selected: '已选', bonus: '加成', breakChance: '失败时等级不下降',
     alwaysSafe: '精炼预览', refinementGuaranteed: '失败时装备等级不会下降', safe15: '精炼保护',
@@ -399,9 +399,9 @@ const extendedTranslations = {
     chooseClassWeapon: 'Chọn vũ khí nghề nghiệp', chooseDevice: 'Chọn thiết bị',
     classSwordsman: 'Kiếm Sĩ', classDruid: 'Druid', classGunslinger: 'Xạ Thủ', classMage: 'Pháp Sư',
     classArcher: 'Cung Thủ', classAcolyte: 'Tu Sĩ', classThief: 'Đạo Tặc', classMerchant: 'Thương Nhân',
-    selectedWeapon: 'VŨ KHÍ ĐÃ CHỌN', forgeHeading: 'CƯỜNG HÓA <em>+15</em>',
-    materialLine: 'Nguyên liệu: {material}', statsLine: 'Chỉ số chính: {stats}', bonusLine: 'Thưởng ở +15: {bonus}',
-    forgeTierLine: 'ĐÃ CHỌN +{level} — THƯỞNG +15: {bonus}',
+    selectedWeapon: 'VŨ KHÍ ĐÃ CHỌN', forgeHeading: 'CƯỜNG HÓA',
+    materialLine: 'Nguyên liệu: {material}', statsLine: 'Chỉ số chính: {stats}', bonusLine: 'Thưởng: {bonus}',
+    forgeTierLine: 'ĐÃ CHỌN +{level}',
     pronteraForge: 'LÒ RÈN PRONTERA', refinementSystem: 'XEM TRƯỚC CƯỜNG HÓA', online: 'XEM TRƯỚC',
     materialLabel: 'NGUYÊN LIỆU', selected: 'ĐÃ CHỌN', bonus: 'THƯỞNG', breakChance: 'THẤT BẠI KHÔNG GIẢM CẤP',
     alwaysSafe: 'XEM TRƯỚC CƯỜNG HÓA', refinementGuaranteed: 'THẤT BẠI KHÔNG LÀM GIẢM CẤP', safe15: 'BẢO VỆ CƯỜNG HÓA',
@@ -425,9 +425,9 @@ const extendedTranslations = {
     chooseClassWeapon: 'Pilih senjata kelas', chooseDevice: 'Pilih peranti',
     classSwordsman: 'Pendekar', classDruid: 'Druid', classGunslinger: 'Penembak', classMage: 'Ahli Sihir',
     classArcher: 'Pemanah', classAcolyte: 'Akolit', classThief: 'Pencuri', classMerchant: 'Pedagang',
-    selectedWeapon: 'SENJATA DIPILIH', forgeHeading: 'TEMPAAN <em>+15</em>',
-    materialLine: 'Bahan: {material}', statsLine: 'Stat Utama: {stats}', bonusLine: 'Bonus pada +15: {bonus}',
-    forgeTierLine: '+{level} DIPILIH — BONUS +15: {bonus}',
+    selectedWeapon: 'SENJATA DIPILIH', forgeHeading: 'TEMPAAN',
+    materialLine: 'Bahan: {material}', statsLine: 'Stat Utama: {stats}', bonusLine: 'Bonus: {bonus}',
+    forgeTierLine: '+{level} DIPILIH',
     pronteraForge: 'TEMPAAN PRONTERA', refinementSystem: 'PRATONTON TEMPAAN', online: 'PRATONTON',
     materialLabel: 'BAHAN', selected: 'DIPILIH', bonus: 'BONUS', breakChance: 'TAHAP TIDAK TURUN JIKA GAGAL',
     alwaysSafe: 'PRATONTON TEMPAAN', refinementGuaranteed: 'KEGAGALAN TIDAK MENURUNKAN TAHAP', safe15: 'PERLINDUNGAN TEMPAAN',
@@ -451,9 +451,9 @@ const extendedTranslations = {
     chooseClassWeapon: 'Pumili ng sandata ng klase', chooseDevice: 'Pumili ng device',
     classSwordsman: 'Mandirigma', classDruid: 'Druid', classGunslinger: 'Barilan', classMage: 'Mago',
     classArcher: 'Mamamana', classAcolyte: 'Akolito', classThief: 'Magnanakaw', classMerchant: 'Mangangalakal',
-    selectedWeapon: 'NAPILING SANDATA', forgeHeading: 'REFINE <em>+15</em>',
-    materialLine: 'Materyal: {material}', statsLine: 'Pangunahing Stats: {stats}', bonusLine: 'Bonus sa +15: {bonus}',
-    forgeTierLine: 'NAPILI ANG +{level} — BONUS SA +15: {bonus}',
+    selectedWeapon: 'NAPILING SANDATA', forgeHeading: 'REFINE',
+    materialLine: 'Materyal: {material}', statsLine: 'Pangunahing Stats: {stats}', bonusLine: 'Bonus: {bonus}',
+    forgeTierLine: 'NAPILI ANG +{level}',
     pronteraForge: 'PANDAYAN NG PRONTERA', refinementSystem: 'PREVIEW NG REFINE', online: 'PREVIEW',
     materialLabel: 'MATERYAL', selected: 'NAPILI', bonus: 'BONUS', breakChance: 'WALANG PAGBABA KAPAG PUMALYA',
     alwaysSafe: 'PREVIEW NG REFINE', refinementGuaranteed: 'HINDI BABABA ANG LEVEL KAPAG PUMALYA', safe15: 'PROTEKSYON SA REFINEMENT',
@@ -477,9 +477,9 @@ const extendedTranslations = {
     chooseClassWeapon: '選擇職業武器', chooseDevice: '選擇裝置',
     classSwordsman: '劍士', classDruid: '德魯伊', classGunslinger: '槍手', classMage: '法師',
     classArcher: '弓箭手', classAcolyte: '服事', classThief: '盜賊', classMerchant: '商人',
-    selectedWeapon: '已選武器', forgeHeading: '精煉 <em>+15</em>',
-    materialLine: '材料：{material}', statsLine: '主要能力：{stats}', bonusLine: '+15加成：{bonus}',
-    forgeTierLine: '已選 +{level} — +15加成：{bonus}',
+    selectedWeapon: '已選武器', forgeHeading: '精煉',
+    materialLine: '材料：{material}', statsLine: '主要能力：{stats}', bonusLine: '加成：{bonus}',
+    forgeTierLine: '已選 +{level}',
     pronteraForge: '普隆德拉鍛造爐', refinementSystem: '精煉預覽', online: '預覽',
     materialLabel: '材料', selected: '已選', bonus: '加成', breakChance: '失敗時等級不下降',
     alwaysSafe: '精煉預覽', refinementGuaranteed: '失敗時裝備等級不會下降', safe15: '精煉保護',
@@ -518,7 +518,7 @@ Object.entries(interfaceTranslations).forEach(([language, values]) => {
   });
 });
 const classData = {
-  druid: { key: 'druid', tag: '✦ NEW CLASS', glow: 'rgba(56, 189, 248, 0.24)', advancement: 'Druid → Karnos / Alitea', description: 'Primal shapeshifters wielding nature staffs and runic blades, shifting between Werewolf, Wereraptor, and Arcanist forms.', style: '3-Form Shapeshift', role: 'Hybrid / Versatile', skill: 'Primal Morph', glyph: '❋' },
+  druid: { key: 'druid', tag: '✦ NEW CLASS', glow: 'rgba(56, 189, 248, 0.24)', advancement: '', description: 'Primal shapeshifters wielding nature staffs and runic blades, shifting between Werewolf, Wereraptor, and Human Arcanist forms.', style: 'Werewolf / Wereraptor / Human Arcanist', role: 'Hybrid / Versatile', skill: 'Primal Morph', glyph: '❋' },
   swordsman: { key: 'swordman', tag: 'VANGUARD', glow: 'rgba(239, 68, 68, 0.22)', advancement: 'Swordsman → Knight / Crusader', description: 'Armored frontline vanguards wielding rune-forged greatswords to shatter enemy lines and anchor party defenses.', style: 'Heavy Blade & Shield', role: 'Frontline / Tank', skill: 'Bowling Bash', glyph: '⚔' },
   mage: { key: 'mage', tag: 'ELEMENTALIST', glow: 'rgba(59, 130, 246, 0.24)', advancement: 'Mage → Wizard / Sage', description: 'Elemental spellcasters channeling arcane staves to control crowds and unleash devastating wide-area magic.', style: 'Elemental AoE Magic', role: 'Ranged / Burst DPS', skill: 'Meteor Storm', glyph: '✧' },
   archer: { key: 'archer', tag: 'SHARPSHOOTER', glow: 'rgba(245, 158, 11, 0.22)', advancement: 'Archer → Hunter / Bard & Dancer', description: 'Pinpoint marksmen armed with gilded recurve bows, rapid arrow volleys, and tactical traps from afar.', style: 'Gilded Bow / Precision', role: 'Ranged / Sustained DPS', skill: 'Blitz Beat', glyph: '⌖' },
@@ -530,7 +530,7 @@ const classData = {
 
 const classTranslations = {
   th: {
-    druid: ['ผู้พิทักษ์พงไพร ผู้ใช้พลังธรรมชาติและแปลงร่างเพื่อรับมือทุกการต่อสู้', 'ธรรมชาติและแปลงร่าง', 'ยืดหยุ่น / สนับสนุน', 'ปลุกพลังพฤกษา', 'ดรูอิด → คาร์นอส / อะลิเทีย'],
+    druid: ['ผู้พิทักษ์พงไพร ผู้ใช้พลังธรรมชาติและแปลงร่างเพื่อรับมือทุกการต่อสู้', 'มนุษย์หมาป่า / แรปเตอร์ / อาร์คานิสต์มนุษย์', 'ผสมผสาน / อเนกประสงค์', 'ปลุกพลังพฤกษา', ''],
     swordsman: ['นักรบแนวหน้าผู้กล้าหาญ เผชิญทุกอันตรายด้วยดาบและความแน่วแน่', 'ประชิด / ป้องกัน', 'แนวหน้า / แทงก์', 'จู่โจมดาวตก', 'นักดาบ → ไนท์ / ครูเซเดอร์'],
     mage: ['จอมเวทผู้ควบคุมพลังธาตุเพื่อครองสนามรบจากระยะไกล', 'เวทธาตุ', 'โจมตีไกล / ระเบิดพลัง', 'พายุอาคม', 'เมจ → วิซาร์ด / เซจ'],
     archer: ['มือธนูสายตาเฉียบคม โจมตีจากระยะไกลและไม่ปล่อยให้เป้าหมายหนี', 'โจมตีไกล / แม่นยำ', 'โจมตีไกล / DPS', 'พายุธนู', 'อาร์เชอร์ → ฮันเตอร์ / กวีและนักเต้น'],
@@ -540,7 +540,7 @@ const classTranslations = {
     gunslinger: ['มือปืนผู้สุขุม ครองสนามด้วยกระสุนรวดเร็วและคลังอาวุธที่หลากหลาย', 'โจมตีไกล / ปืน', 'โจมตีไกล / DPS', 'ยิงไม่ยั้ง', 'กันสลิงเกอร์ → เรเบล']
   },
   id: {
-    druid: ['Shapeshifter primal yang menggunakan tongkat alam dan bilah rune, berubah menjadi Werewolf, Wereraptor, atau Arcanist.', 'Shapeshift 3 Form', 'Hibrida / Serbaguna', 'Primal Morph', 'Druid → Karnos / Alitea'],
+    druid: ['Shapeshifter primal yang menggunakan tongkat alam dan bilah rune, berubah menjadi Werewolf, Wereraptor, atau Arcanist.', 'Werewolf / Wereraptor / Human Arcanist', 'Hibrida / Serbaguna', 'Primal Morph', ''],
     swordsman: ['Vanguard berzirah dengan pedang besar berukir rune, merobek barisan musuh dan melindungi pertahanan party.', 'Pedang Berat & Perisai', 'Garis Depan / Tank', 'Bowling Bash', 'Swordsman → Knight / Crusader'],
     mage: ['Penyihir elemen menyalurkan tongkat arcane untuk mengendalikan kerumunan dan melepas sihir area luas.', 'Sihir AoE Elemen', 'Jarak Jauh / Burst DPS', 'Meteor Storm', 'Mage → Wizard / Sage'],
     archer: ['Pemanah presisi dengan busur recurve berlapis emas, rentetan panah cepat, dan jebakan taktis dari jauh.', 'Busur Emas / Presisi', 'Jarak Jauh / DPS Berkelanjutan', 'Blitz Beat', 'Archer → Hunter / Bard & Dancer'],
@@ -560,7 +560,7 @@ const classTranslations = {
     gunslinger: ['双左轮游侠以持续中距离火力与疾速弹幕，打出顶尖 MVP 首领爆发伤害。', '双持金色左轮', 'MVP 猎手 / 爆发输出', '暴走枪击', '神枪手 → 叛军']
   },
   vi: {
-    druid: ['Người bảo vệ thiên nhiên, vận dụng sức mạnh hoang dã và biến hình để vượt qua mọi thử thách.', 'Thiên nhiên / Biến hình', 'Đa năng / Hỗ trợ', 'Thức Tỉnh Xanh', 'Druid → Karnos / Alitea'],
+    druid: ['Người bảo vệ thiên nhiên, vận dụng sức mạnh hoang dã và biến hình để vượt qua mọi thử thách.', 'Werewolf / Wereraptor / Human Arcanist', 'Đa năng / Hỗ trợ', 'Thức Tỉnh Xanh', ''],
     swordsman: ['Chiến binh tiên phong dũng mãnh, đối mặt hiểm nguy bằng thép và ý chí kiên định.', 'Cận chiến / Phòng thủ', 'Tiền tuyến / Đỡ đòn', 'Thiên Thạch Công Kích', 'Swordsman → Knight / Crusader'],
     mage: ['Pháp sư tinh thông huyền thuật, điều khiển nguyên tố để làm chủ chiến trường từ xa.', 'Ma thuật nguyên tố', 'Tầm xa / Bùng nổ', 'Bão Huyền Thuật', 'Mage → Wizard / Sage'],
     archer: ['Xạ thủ tinh mắt tấn công từ xa và không để mục tiêu trốn thoát.', 'Tầm xa / Chính xác', 'Tầm xa / Sát thương', 'Mưa Tên', 'Archer → Hunter / Bard & Dancer'],
@@ -570,7 +570,7 @@ const classTranslations = {
     gunslinger: ['Xạ thủ điềm tĩnh làm chủ chiến trường bằng loạt đạn nhanh và kho vũ khí đa dạng.', 'Tầm xa / Súng', 'Tầm xa / Sát thương', 'Desperado', 'Gunslinger → Rebel']
   },
   ms: {
-    druid: ['Penjaga alam liar yang menguasai kuasa alam dan berubah bentuk untuk menghadapi cabaran.', 'Alam / Jelmaan', 'Serba boleh / Sokongan', 'Kebangkitan Hijau', 'Druid → Karnos / Alitea'],
+    druid: ['Penjaga alam liar yang menguasai kuasa alam dan berubah bentuk untuk menghadapi cabaran.', 'Werewolf / Wereraptor / Human Arcanist', 'Serba boleh / Sokongan', 'Kebangkitan Hijau', ''],
     swordsman: ['Pejuang barisan hadapan yang berani, menghadapi ancaman dengan pedang dan tekad teguh.', 'Melee / Pertahanan', 'Barisan Hadapan / Tank', 'Serangan Meteor', 'Swordsman → Knight / Crusader'],
     mage: ['Ahli sihir yang menguasai unsur untuk mengawal medan perang dari jauh.', 'Sihir Unsur', 'Jarak Jauh / Letusan', 'Ribut Arcane', 'Mage → Wizard / Sage'],
     archer: ['Pemanah tajam yang menyerang dari jauh dan tidak membiarkan sasaran terlepas.', 'Jarak Jauh / Tepat', 'Jarak Jauh / DPS', 'Hujan Anak Panah', 'Archer → Hunter / Bard & Dancer'],
@@ -621,14 +621,14 @@ const extraTranslations = {
   tl: { reviewLaunch: '★ MGA REVIEW NG MANLALARO', communityEyebrow: 'KOMUNIDAD NG MIDGARD', reviewHeading: 'MGA REVIEW NG <em>ADVENTURER.</em>', playerName: 'Pangalan ng manlalaro', reviewClass: 'Klase', shareExperience: 'Ibahagi ang karanasan mo sa Midgard...', postReview: 'I-POST ANG REVIEW', recommended: 'Inirerekomenda', writeComment: '+ MAGSULAT NG KOMENTO', reviewNickname: 'Palayaw', favoriteClass: 'Paboritong klase', yourComment: 'Iyong komento', postComment: 'I-POST ANG KOMENTO' },
   'zh-TW': { reviewLaunch: '★ 玩家評價', communityEyebrow: '米德加爾特社群', reviewHeading: '冒險者<em>評價。</em>', playerName: '玩家名稱', reviewClass: '職業', shareExperience: '分享你在米德加爾特的體驗...', postReview: '發佈評價', recommended: '推薦', writeComment: '+ 撰寫評論', reviewNickname: '暱稱', favoriteClass: '最喜歡的職業', yourComment: '你的評論', postComment: '發佈評論' }
 };
-Object.assign(extraTranslations.en, { featureFree: 'FREE TO PLAY', zeroLimits: 'ZERO LIMITS' });
-Object.assign(extraTranslations.th, { featureFree: 'เล่นฟรี', zeroLimits: 'ไร้ขีดจำกัด' });
-Object.assign(extraTranslations.id, { featureFree: 'MAIN GRATIS', zeroLimits: 'TANPA BATAS' });
-Object.assign(extraTranslations['zh-CN'], { featureFree: '免费游玩', zeroLimits: '无限可能' });
-Object.assign(extraTranslations.vi, { featureFree: 'CHƠI MIỄN PHÍ', zeroLimits: 'KHÔNG GIỚI HẠN' });
-Object.assign(extraTranslations.ms, { featureFree: 'MAIN PERCUMA', zeroLimits: 'TIADA HAD' });
-Object.assign(extraTranslations.tl, { featureFree: 'LIBRENG LARO', zeroLimits: 'WALANG LIMITASYON' });
-Object.assign(extraTranslations['zh-TW'], { featureFree: '免費遊玩', zeroLimits: '無限可能' });
+Object.assign(extraTranslations.en, { featureFree: 'FREE TO PLAY' });
+Object.assign(extraTranslations.th, { featureFree: 'เล่นฟรี' });
+Object.assign(extraTranslations.id, { featureFree: 'MAIN GRATIS' });
+Object.assign(extraTranslations['zh-CN'], { featureFree: '免费游玩' });
+Object.assign(extraTranslations.vi, { featureFree: 'CHƠI MIỄN PHÍ' });
+Object.assign(extraTranslations.ms, { featureFree: 'MAIN PERCUMA' });
+Object.assign(extraTranslations.tl, { featureFree: 'LIBRENG LARO' });
+Object.assign(extraTranslations['zh-TW'], { featureFree: '免費遊玩' });
 Object.assign(extraTranslations.en, { featureCross: 'CROSS-PROGRESSION', featureSafe: 'REFINEMENT PROTECTION', featureFarm: 'OFFLINE FARM' });
 Object.assign(extraTranslations.th, { featureCross: '\u0e40\u0e25\u0e48\u0e19\u0e02\u0e49\u0e32\u0e21\u0e41\u0e1e\u0e25\u0e15\u0e1f\u0e2d\u0e23\u0e4c\u0e21', featureSafe: 'ระบบป้องกันการลดระดับ', featureFarm: '\u0e1f\u0e32\u0e23\u0e4c\u0e21\u0e2d\u0e2d\u0e1f\u0e44\u0e25\u0e19\u0e4c' });
 Object.assign(extraTranslations.id, { featureCross: 'PROGRES LINTAS PLATFORM', featureSafe: 'PERLINDUNGAN REFINING', featureFarm: 'FARM OFFLINE' });
@@ -1019,12 +1019,14 @@ document.querySelector('.refine-action').addEventListener('click', () => {
 
 const farmSlider = document.querySelector('#farm-hours');
 function updateFarm() {
+  if (!farmSlider) return;
   const hours = Number(farmSlider.value);
-  document.querySelector('#hours-value').textContent = hours;
+  const hoursValue = document.querySelector('#hours-value');
+  if (hoursValue) hoursValue.textContent = hours;
   const percentage = ((hours - 1) / 23) * 100;
   farmSlider.style.background = `linear-gradient(90deg,var(--cyan) 0%,var(--cyan) ${percentage}%,#29364a ${percentage}%,#29364a 100%)`;
 }
-farmSlider.addEventListener('input', updateFarm);
+farmSlider?.addEventListener('input', updateFarm);
 
 document.querySelector('.setup-close').addEventListener('click', () => {
   if (currentSectionId === 'home') setupDismissed = true;
